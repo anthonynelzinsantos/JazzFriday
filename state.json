@@ -7892,7 +7892,7 @@
    "released": "1976-01-01",
    "partial": true,
    "apple": "https://music.apple.com/fr/album/yellow-fields/1443651789",
-   "genre": "Pop",
+   "genre": "Jazz",
    "first_seen": "2026-12-12"
   },
   "sujomstt2j7vy": {
@@ -7918,7 +7918,8 @@
    "released": "1974-11-01",
    "partial": true,
    "apple": null,
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "genre": "Jazz"
   },
   "b8cs92yjdw648": {
    "id": "b8cs92yjdw648",
@@ -7927,10 +7928,11 @@
    "artist": "Steve Kuhn",
    "hires": true,
    "cover": "https://static.qobuz.com/images/covers/48/w6/b8cs92yjdw648_600.jpg",
-   "released": "1975-01-01",
+   "released": "1974-01-01",
    "partial": true,
    "apple": null,
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "genre": "Jazz"
   },
   "o69ctzktfjbl5": {
    "id": "o69ctzktfjbl5",
@@ -7956,6 +7958,121 @@
    "partial": true,
    "apple": null,
    "first_seen": "2026-12-12"
+  },
+  "dd4js6y17upv1": {
+   "id": "dd4js6y17upv1",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/live-at-jassmine-jazz-cats-jan-ptaszyn-wroblewski/dd4js6y17upv1",
+   "title": "Live at Jassmine (Live)",
+   "artist": "Jan Ptaszyn Wróblewski",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/v1/up/dd4js6y17upv1_600.jpg",
+   "released": "2026-12-18",
+   "genre": "Jazz",
+   "partial": true,
+   "apple": null,
+   "first_seen": "2026-12-18"
+  },
+  "tyyyt8mhsflxo": {
+   "id": "tyyyt8mhsflxo",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/jazz-for-peace-onj-orchestra-nazionale-jazz-dei-conservatori-italiani-sunrise-string-jazz-quartet-fabrizio-bosso/tyyyt8mhsflxo",
+   "title": "Jazz for Peace",
+   "artist": "ONJ Orchestra Nazionale Jazz dei Conservatori italiani",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/xo/fl/tyyyt8mhsflxo_600.jpg",
+   "released": "2026-12-11",
+   "genre": "Jazz contemporain",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/jazz-for-peace/6833916334",
+   "first_seen": "2026-12-18"
+  },
+  "wj4ftu2zb060e": {
+   "id": "wj4ftu2zb060e",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/daimon-eric-thielemans-jozef-dumoulin/wj4ftu2zb060e",
+   "title": "Daimon",
+   "artist": "Eric Thielemans",
+   "hires": false,
+   "cover": "https://static.qobuz.com/images/covers/0e/06/wj4ftu2zb060e_600.jpg",
+   "released": "2026-11-13",
+   "genre": "Jazz",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/daimon/6833028622",
+   "first_seen": "2026-12-18"
+  },
+  "wyhtdjngud4u5": {
+   "id": "wyhtdjngud4u5",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/invocations-the-moth-and-the-flame-keith-jarrett/wyhtdjngud4u5",
+   "title": "Invocations / The Moth and the Flame",
+   "artist": "Keith Jarrett",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/u5/d4/wyhtdjngud4u5_600.jpg",
+   "released": "1981-05-27",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/invocations-the-moth-and-the-flame/1445880018",
+   "genre": "Jazz",
+   "first_seen": "2026-12-18"
+  },
+  "ztny6j63ywp21": {
+   "id": "ztny6j63ywp21",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/old-friends-new-friends-ralph-towner/ztny6j63ywp21",
+   "title": "Old Friends, New Friends",
+   "artist": "Ralph Towner",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/21/wp/ztny6j63ywp21_600.jpg",
+   "released": "1979-11-01",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/old-friends-new-friends-ep/1443532394",
+   "genre": "Jazz",
+   "first_seen": "2026-12-18"
+  },
+  "wb5ia34gbaadt": {
+   "id": "wb5ia34gbaadt",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/grazing-dreams-collin-walcott/wb5ia34gbaadt",
+   "title": "Grazing Dreams",
+   "artist": "Collin Walcott",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/dt/aa/wb5ia34gbaadt_600.jpg",
+   "released": "1977-09-01",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/grazing-dreams/1443510201",
+   "genre": "Jazz",
+   "first_seen": "2026-12-18"
+  },
+  "mzw29oiks839f": {
+   "id": "mzw29oiks839f",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/rubisa-patrol-mark-isham-art-lande-bill-douglass-glenn-cronkhite/mzw29oiks839f",
+   "title": "Rubisa Patrol",
+   "artist": "Art Lande",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/9f/83/mzw29oiks839f_600.jpg",
+   "released": "1976-01-01",
+   "partial": true,
+   "apple": null,
+   "first_seen": "2026-12-18"
+  },
+  "a132cz1q7kves": {
+   "id": "a132cz1q7kves",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/clouds-in-my-head-arild-andersen/a132cz1q7kves",
+   "title": "Clouds in My Head",
+   "artist": "Arild Andersen",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/es/kv/a132cz1q7kves_600.jpg",
+   "released": "1975-01-01",
+   "partial": true,
+   "apple": null,
+   "first_seen": "2026-12-18"
+  },
+  "g3cyubl1bxl9l": {
+   "id": "g3cyubl1bxl9l",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/sargasso-sea-ralph-towner-john-abercrombie/g3cyubl1bxl9l",
+   "title": "Sargasso Sea",
+   "artist": "John Abercrombie",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/9l/xl/g3cyubl1bxl9l_600.jpg",
+   "released": "1976-10-01",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/sargasso-sea/1443514065",
+   "genre": "Jazz",
+   "first_seen": "2026-12-18"
   }
  }
 }
