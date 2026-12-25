@@ -7356,7 +7356,7 @@
    "artist": "Shamek Farrah",
    "hires": true,
    "cover": "https://static.qobuz.com/images/covers/cv/4b/q46mss7ar4bcv_600.jpg",
-   "released": "2026-11-27",
+   "released": "1974-01-01",
    "genre": "Jazz",
    "partial": true,
    "apple": "https://music.apple.com/fr/album/first-impressions-deluxe-edition-remastered/6820272263",
@@ -8018,7 +8018,7 @@
    "artist": "Ralph Towner",
    "hires": true,
    "cover": "https://static.qobuz.com/images/covers/21/wp/ztny6j63ywp21_600.jpg",
-   "released": "1979-11-01",
+   "released": "1979-07-01",
    "partial": true,
    "apple": "https://music.apple.com/fr/album/old-friends-new-friends-ep/1443532394",
    "genre": "Jazz",
@@ -8031,7 +8031,7 @@
    "artist": "Collin Walcott",
    "hires": true,
    "cover": "https://static.qobuz.com/images/covers/dt/aa/wb5ia34gbaadt_600.jpg",
-   "released": "1977-09-01",
+   "released": "1977-02-01",
    "partial": true,
    "apple": "https://music.apple.com/fr/album/grazing-dreams/1443510201",
    "genre": "Jazz",
@@ -8073,6 +8073,19 @@
    "apple": "https://music.apple.com/fr/album/sargasso-sea/1443514065",
    "genre": "Jazz",
    "first_seen": "2026-12-18"
+  },
+  "caqufnaxp0btg": {
+   "id": "caqufnaxp0btg",
+   "qobuz": "https://www.qobuz.com/fr-fr/album/the-pier-david-binney/caqufnaxp0btg",
+   "title": "The Pier",
+   "artist": "David Binney",
+   "hires": true,
+   "cover": "https://static.qobuz.com/images/covers/tg/0b/caqufnaxp0btg_600.jpg",
+   "released": "2026-12-04",
+   "genre": "Jazz fusion & Jazz rock",
+   "partial": true,
+   "apple": "https://music.apple.com/fr/album/the-pier/6821981574",
+   "first_seen": "2026-12-25"
   }
  }
 }
